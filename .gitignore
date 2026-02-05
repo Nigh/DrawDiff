@@ -1,0 +1,6 @@
+output
+grid_output*
+ref*
+config.yaml
+*.log
+drawdiff

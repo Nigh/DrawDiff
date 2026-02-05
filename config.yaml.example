@@ -1,0 +1,11 @@
+api:
+  base_url: "https://generativelanguage.googleapis.com/v1beta/openai/"
+  token: "sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  model: "gemini-3-pro-image-preview"
+
+generation:
+  prompt: "参考上传的图片中的主体(参考图仅用于描述需要绘制的主体是什么)。绘制这个主体的9个不同角度不同画风（包含水墨画、日本动画风格、美式动画风格、素描、街头涂鸦、3D模型、油画、像素画等）的差分版本。排列成九宫格的形式。九宫格为3x3，每个格子尺寸严格一致都为正方形。九宫格图片只包含图像！不要添加任何描述文字或标签或者任何装饰！"
+
+processing:
+  padding: "2%"
+  output_dir: "./output"
