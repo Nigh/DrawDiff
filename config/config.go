@@ -87,8 +87,8 @@ func ParsePadding(paddingStr string, imageSize int) (int, error) {
 		return 0, nil
 	}
 
-	rePercent := regexp.MustCompile(`^(\d+(?:\.\d+)?)%$`)
-	rePixel := regexp.MustCompile(`^(\d+)(?:px)?$`)
+	rePercent := regexp.MustCompile(`^(-?\d+(?:\.\d+)?)%$`)
+	rePixel := regexp.MustCompile(`^(-?\d+)(?:px)?$`)
 
 	if m := rePercent.FindStringSubmatch(paddingStr); len(m) > 1 {
 		pct, _ := strconv.ParseFloat(m[1], 64)
