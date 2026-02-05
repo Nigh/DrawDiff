@@ -4,3 +4,4 @@ ref*
 config.yaml
 *.log
 drawdiff
+*.yaml
